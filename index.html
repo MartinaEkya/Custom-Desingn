@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Desingn digital</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+        header {
+            background: linear-gradient(135deg, #72cbf7, #003cff);
+            color: rgb(255, 255, 255);
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            animation: fadeInDown 1s ease-out;
+        }
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        header p {
+            font-size: 1.2em;
+            margin-bottom: 20px;
+            opacity: 0.9;
+        }
+        nav {
+            margin-top: 15px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: 400;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: #fff;
+            text-shadow: 0 0 5px rgba(255,255,255,0.5);
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        section {
+            margin: 40px 0;
+            animation: fadeInUp 1s ease-out;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        section h2 {
+            text-align: center;
+            font-size: 2em;
+            margin-bottom: 30px;
+            color: #091362;
+            position: relative;
+        }
+        section h2::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background: linear-gradient(135deg, #003cff, #003cff);
+            margin: 10px auto;
+            border-radius: 2px;
+        }
+        #home p {
+            text-align: center;
+            font-size: 1.1em;
+            max-width: 800px;
+            margin: 0 auto;
+            color: #555;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        .item {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            text-align: center;
+            transition: all 0.3s ease;
+            overflow: hidden;
+        }
+        .item:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+        .item img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            transition: transform 0.3s ease;
+        }
+        .item:hover img {
+            transform: scale(1.05);
+        }
+        .item h3 {
+            font-size: 1.4em;
+            margin: 10px 0;
+            color: #333;
+        }
+        .item p {
+            color: #666;
+            margin-bottom: 15px;
+        }
+        .buy-btn {
+            background: linear-gradient(135deg, #550970, hsl(322, 100%, 65%));
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 500;
+            margin-top: 10px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(150, 37, 211, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        .buy-btn:hover {
+            background: linear-gradient(135deg, #e27cda, #b62dc2);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(37, 211, 102, 0.4);
+        }
+        .buy-btn:active {
+            transform: translateY(0);
+        }
+        footer {
+            background: linear-gradient(135deg, #333, #222);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 50px;
+            position: relative;
+        }
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #4CAF50, transparent);
+        }
+        footer p {
+            margin: 10px 0;
+        }
+        .whatsapp-link {
+            color: #25D366;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            transition: color 0.3s ease;
+        }
+        .whatsapp-link::before {
+            content: '📱'; /* Icon WA sederhana */
+            font-size: 1.2em;
+        }
+        .whatsapp-link:hover {
+            color: #fff;
+            text-shadow: 0 0 5px rgba(37, 211, 102, 0.5);
+        }
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+            nav a {
+                margin: 0 10px;
+                font-size: 0.9em;
+            }
+            .gallery {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .buy-btn {
+                padding: 15px 30px;
+                font-size: 18px;
+            }
+            section h2 {
+                font-size: 1.7em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Template Design Digital Marketplace</h1>
+        <p>Template Poster & PPT Berkualitas untuk Bisnis Anda</p>
+        <nav>
+            <a href="market.html">Home</a>
+            <a href="produk.html">Catalogue</a>
+            <a href="about.html">About Us</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section id="home">
+            <h2>Welcome!</h2>
+            <p>Kami menyediakan template poster yang siap digunakan. Mulai dari Rp50.000, kamu bisa dapatkan template yang keren. Checkout right now!</p>
+        </section>
+
+        <section id="gallery">
+            <h2>Galeri Template</h2>
+            <div class="gallery">
+                <div class="item">
+                    <img src="download (2).jpg" alt="Template Poster 1">
+                    <h3>Template Poster Promosi</h3>
+                    <p>Desain modern untuk iklan bisnis. Harga: Rp75.000</p>
+                    <button class="buy-btn" onclick="openWhatsApp('Template Poster Promosi', 'Rp75.000')">Beli Sekarang</button>
+                </div>
+                <div class="item">
+                    <img src="9 nilai anti korupsi.jpg" alt="Template poster layanan masyarakat">
+                    <h3>Template poster layanan masyarakat</h3>
+                    <p>Template poster layanan masyarakat. Harga: Rp100.000</p>
+                    <button class="buy-btn" onclick="openWhatsApp('Template poster layanan masyarakat', 'Rp100.000')">Beli Sekarang</button>
+                </div>
+                <div class="item">
+                    <img src="Rock Music Event Festival Poster Flyer Design PSD.jpg" alt="Template Poster 2">
+                    <h3>Template Poster Event</h3>
+                    <p>Untuk acara dan seminar. Harga: Rp60.000</p>
+                    <button class="buy-btn" onclick="openWhatsApp('Template Poster Event', 'Rp60.000')">Beli Sekarang</button>
+                </div>
+                <div class="">
+                <!-- Tambah item lain di sini, misalnya: -->
+                <!-- <div class="item"> ... </div> -->
+            </div>
+        </section>
+    </div>
+
+    <footer id="contact">
+        <p>&copy; 2025 Template Design Marketplace. Semua hak dilindungi.</p>
+        <p>Hubungi kami via WhatsApp: <a href="https://wa.me/+6287847520683?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20template" class="whatsapp-link" target="_blank">+6287847520683</a></p>
+        <p>Klik link di atas untuk chat langsung!</p>
+    </footer>
+
+    <script>
+        function openWhatsApp(namaTemplate, harga) {
+            const nomorWA = '6287847520683';
+            const pesan = `Halo, saya ingin membeli ${namaTemplate} seharga ${harga}. Bagaimana cara pembayarannya?`;
+            const url = `https://wa.me/${nomorWA}?text=${encodeURIComponent(pesan)}`;
+            window.open(url, '_blank');
+        }
+    </script>
+</body>
+</html>
